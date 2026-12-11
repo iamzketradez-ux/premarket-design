@@ -1,0 +1,20 @@
+{
+  "name": "conversion-studio",
+  "version": "0.1.0",
+  "description": "Two connected engines for business work: Script Architect (hooks, scripts, sales conversations, copy, research) and Visual Architect (web design, landing pages, ad creative, design systems, image/video/web prompts). Both run off one buyer brief and an evidence-graded psychology core.",
+  "keywords": [
+    "copywriting",
+    "hooks",
+    "scripts",
+    "sales",
+    "persuasion",
+    "conversion",
+    "web-design",
+    "landing-page",
+    "prompts",
+    "psychology"
+  ],
+  "author": {
+    "name": "ZKE"
+  }
+}
