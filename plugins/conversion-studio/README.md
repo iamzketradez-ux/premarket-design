@@ -4,7 +4,7 @@ Two connected engines for business work, driven by one buyer brief and one evide
 
 | Skill | Makes | Modes |
 |---|---|---|
-| **script-architect** | Hooks, short-form scripts, ads, VSLs, sales-call guides, objection handling, DMs, emails, landing-page copy | Write · Research · Review · Roleplay · Prompt pack · Test plan |
+| **script-architect** | Hooks, short-form scripts, ads, VSLs, sales-call guides, objection handling, DMs, emails, landing-page copy | Write · Research · Review · Roleplay · Prompt pack · Learn from video · Test plan |
 | **visual-architect** | Landing pages, pricing and checkout, ad creatives, thumbnails, brand/design systems, tokens | Direction · Build · Critique · Prompt pack |
 
 **How they connect:** both read the same `briefs/<business>.md` (offer, buyer, awareness level, objections, real proof, voice). Script Architect ends every visual asset with a *visual handoff*; Visual Architect designs from it. Same message, same buyer, words and visuals pulling one way.
@@ -30,6 +30,7 @@ Just ask; the skills trigger on the task:
 - "Mine these reviews for voice of customer and update the brief." (paste reviews)
 - "Design the landing page for this script — dark-luxury — and build it."
 - "Critique this page" (screenshot or URL).
+- "Transcribe this YouTube video and pull out the techniques I can use: <link>."
 - "Give me Midjourney prompts for a campaign moodboard in this brand."
 
 First time for a business, it asks at most five questions and offers to save the brief. Ask for "clean" output to drop the why-it-works annotations.

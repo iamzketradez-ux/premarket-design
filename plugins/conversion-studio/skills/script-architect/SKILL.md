@@ -1,6 +1,6 @@
 ---
 name: script-architect
-description: Use for any persuasive words for a business - hooks, short-form video scripts, ads, VSLs, sales call scripts, discovery and objection handling, DMs, emails, landing page copy, offers - and for researching the buyer psychology, voice-of-customer and competitor messaging behind them, or for writing reusable prompts that generate these. Grounds every choice in evidence-graded psychology and a shared buyer brief that also feeds visual-architect.
+description: Use for any persuasive words for a business - hooks, short-form video scripts, ads, VSLs, sales call scripts, discovery and objection handling, DMs, emails, landing page copy, offers - and for researching the buyer psychology, voice-of-customer and competitor messaging behind them, or for writing reusable prompts that generate these, or for transcribing and learning from YouTube videos on scriptwriting, speaking and sales. Grounds every choice in evidence-graded psychology and a shared buyer brief that also feeds visual-architect.
 ---
 
 # Script Architect
@@ -20,6 +20,7 @@ Writes the words that move a buyer: hooks, scripts, sales conversations and copy
 | `references/research.md` | Research requests, voice-of-customer, competitor analysis |
 | `references/prompt-templates.md` | The user wants prompts to reuse or run in other tools |
 | `references/qa-rubric.md` | Scoring a draft — your own or the user's |
+| `references/learn-from-video.md` | The user sends a YouTube/video link or transcript to transcribe or learn from |
 
 ## Workflow
 
@@ -71,6 +72,7 @@ For any asset with a visual side (video, ad, landing page, carousel), append:
 - **Review:** score the user's existing script or copy with `qa-rubric.md`, then give the three highest-impact fixes with rewritten lines. Lead with the verdict.
 - **Roleplay / practice:** run a live sales-call or objection drill from `conversation.md`; play the buyer realistically (including hard objections), then debrief with specific moments and better lines.
 - **Prompt pack:** produce reusable prompts from `prompt-templates.md`, filled with the brief, for the user to run in other tools or later sessions.
+- **Learn from video:** for a YouTube link or transcript, follow `learn-from-video.md`: transcribe, extract techniques with evidence grades, apply them to the user's business, and add them to `library/techniques.md`. State the credit cost before using a paid tool.
 - **Test plan:** for a set of hooks or variants, say what to test, the metric, and how many posts or how much traffic before calling a winner. One post is a test, not a result.
 
 ## Principles that override everything
