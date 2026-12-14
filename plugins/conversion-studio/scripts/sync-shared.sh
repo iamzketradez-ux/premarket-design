@@ -11,3 +11,9 @@ for skill in "$root"/skills/*/; do
   done
   echo "synced shared -> $(basename "$skill")"
 done
+
+# prompt-architect also carries both engines' prompt templates.
+pa="$root/skills/prompt-architect/references"
+cp "$root/skills/script-architect/references/prompt-templates.md" "$pa/script-prompt-templates.md"
+cp "$root/skills/visual-architect/references/prompt-templates.md" "$pa/visual-prompt-templates.md"
+echo "synced prompt templates -> prompt-architect"

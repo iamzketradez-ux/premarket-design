@@ -1,12 +1,17 @@
 {
   "name": "zke-studio",
-  "owner": { "name": "ZKE" },
-  "metadata": { "description": "Business tools by ZKE", "version": "0.1.0" },
+  "owner": {
+    "name": "ZKE"
+  },
+  "metadata": {
+    "description": "Business tools by ZKE",
+    "version": "0.2.0"
+  },
   "plugins": [
     {
       "name": "conversion-studio",
       "source": "./plugins/conversion-studio",
-      "description": "Script Architect + Visual Architect: buyer-psychology-driven scripts, hooks, sales conversations, web design and generation prompts from one shared brief."
+      "description": "Prompt Architect + Script Architect + Visual Architect: spoken ideas into expert prompts, buyer-psychology-driven scripts and sales conversations, web design and generation prompts, all from one shared brief."
     }
   ]
 }

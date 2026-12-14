@@ -1,7 +1,7 @@
 {
   "name": "conversion-studio",
-  "version": "0.1.0",
-  "description": "Two connected engines for business work: Script Architect (hooks, scripts, sales conversations, copy, research) and Visual Architect (web design, landing pages, ad creative, design systems, image/video/web prompts). Both run off one buyer brief and an evidence-graded psychology core.",
+  "version": "0.2.0",
+  "description": "Three connected engines for business work: Prompt Architect (turn a spoken idea into a precise, expert-grade prompt for any tool), Script Architect (hooks, scripts, sales conversations, copy, research) and Visual Architect (web design, landing pages, ad creative, design systems, image/video/web prompts). All run off one buyer brief and an evidence-graded psychology core.",
   "keywords": [
     "copywriting",
     "hooks",

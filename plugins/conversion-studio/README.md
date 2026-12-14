@@ -1,9 +1,10 @@
 # Conversion Studio
 
-Two connected engines for business work, driven by one buyer brief and one evidence-graded psychology core.
+Three connected engines for business work, driven by one buyer brief and one evidence-graded psychology core.
 
 | Skill | Makes | Modes |
 |---|---|---|
+| **prompt-architect** | Turns a spoken or typed idea into a precise, expert-vocabulary prompt for any tool — or one idea into matching script + visual prompts | Script · Visual · Unified · General |
 | **script-architect** | Hooks, short-form scripts, ads, VSLs, sales-call guides, objection handling, DMs, emails, landing-page copy | Write · Research · Review · Roleplay · Prompt pack · Learn from video · Test plan |
 | **visual-architect** | Landing pages, pricing and checkout, ad creatives, thumbnails, brand/design systems, tokens | Direction · Build · Critique · Prompt pack |
 
@@ -19,11 +20,16 @@ Two connected engines for business work, driven by one buyer brief and one evide
 /plugin install conversion-studio@zke-studio
 ```
 
-**claude.ai / Claude apps:** run `scripts/package.sh`, then upload `dist/script-architect.zip` and `dist/visual-architect.zip` in Settings → Capabilities → Skills (one at a time).
+**claude.ai / Claude apps:** run `scripts/package.sh`, then upload `dist/prompt-architect.zip`, `dist/script-architect.zip` and `dist/visual-architect.zip` in Settings → Capabilities → Skills (one at a time).
+
+## A dedicated Prompt Studio chat
+
+Create a Claude Project, paste [`project/prompt-studio-instructions.md`](project/prompt-studio-instructions.md) into its instructions, and enable the three skills. Every chat in that project then takes your spoken ideas and returns finished prompts.
 
 ## Use
 
-Just ask; the skills trigger on the task:
+Just ask; the skills trigger on the task (or use `/conversion-studio:prompt-architect`, `/conversion-studio:script-architect`, `/conversion-studio:visual-architect` in Claude Code):
+- "Turn this into a prompt: <voice note>."
 - "Write 3 hooks and a 40-second reel script for <offer>."
 - "Build a discovery call guide and objection handlers for <offer>."
 - "Roleplay a skeptical prospect for <offer>, then debrief me."
