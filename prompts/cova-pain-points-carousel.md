@@ -30,7 +30,7 @@ BRAND SYSTEM (identical on every slide)
 - Problem state: the person looks stressed or unsure. White handwritten notes and hand-drawn arrows float around them, like marker on glass.
 - Calm state (slide 6 only, and small glass cards on pain slides): a soft violet glow ring around the person; frosted glass cards with a thin line icon, a short label and a check mark.
 - Headline: heavy white geometric sans-serif, large, left aligned in the top third. Exactly one key word in accent violet #9E4EFB, with a hand-drawn violet underline under that word.
-- Top bar on every slide: small COVA four-pointed star mark and the word COVA top left; the handle [HANDLE] top right, small, 60% white.
+- Top bar on every slide: small COVA four-pointed star mark and the word COVA top left; the handle @cova.abroad top right, small, 60% white.
 - Pain slides only: a small counter top right under the handle, e.g. "01 / 04", in a thin outlined violet pill.
 - Relief line: at the bottom, inside one small frosted glass card with a violet check mark. Regular weight, white.
 - Source line, where a figure is shown: tiny, 50% white, under the relief card.
@@ -85,7 +85,6 @@ Slide 6 (the turn and the call to action)
 ## Notes
 
 - **Every figure is real:** €50 quote vs €10 to €23 usual taxi, and €1,930 vs €5,745 a month, both from COVA's Lisbon data in the playbook (checked Dec 9, 2026). Recheck them before posting.
-- **Replace `[HANDLE]`** with COVA's Instagram handle before running.
 - **AI-made people are illustrations,** not COVA users. Never caption them as customers.
 - **If text keeps breaking** in ChatGPT, generate the slides without text ("no text in the image") and add the copy in Canva or Figma with the same type rules. Exact text is the one thing image models still get wrong most often.
 - **Caption draft** (plain, no em dashes):
